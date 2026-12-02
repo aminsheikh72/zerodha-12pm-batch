@@ -79,3 +79,90 @@
     border: none;
     margin-top: 50px;
 }
+.sec-2{
+    width: 100%;
+    min-height: 100vh;
+}
+.sec-2 .sec-2-upper{
+    width: 100%;
+    height: 80px;
+    padding-inline: 80px;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F6FBFF;
+}
+.sec-2 .sec-2-upper span{
+    font-size: 12px;
+
+    color: rgba(0, 0, 0, 0.71);
+    line-height: 24px;
+}
+.sec-2 .sec-2-middle{
+    width: 100%;
+    min-height: 300px;
+    margin-top: 70px;
+    padding-inline: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sec-2 .sec-2-middle .sec-2-left{
+    width: 40%;
+    height: inherit;
+}
+.sec-2-left p{
+    margin-block: 30px;
+}
+.sec-2 .sec-2-middle .sec-2-right{
+    width: 60%;
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-inline: 30px;
+   
+}
+.sec-2-right .sec-2-images{
+    display: flex;
+    align-items: end;
+}
+.sec-2-right .sec-2-images img{
+    width: 80px;
+}
+.sec-2-right .sec-2-images span{
+    font-size: 12px;
+}
+.sec-2 .sec-2-lower{
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+}
+.sec-2-lower .lower-left{
+    width: 50%;
+    height: 400px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.sec-2-lower .lower-left img{
+    width: 380px;
+}
+.sec-2-lower .lower-right{
+    width: 50%;
+    height: 400px;
+    
+}
+.sec-2-lower .lower-right h1{
+    font-size: 32px;
+    font-weight: 400;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.sec-2-lower .lower-right .lower-right-p{
+ margin-top: 40px;   
+}
+.sec-2-lower .lower-right .lower-right-p p{
+font-size: 16px;
+margin-bottom: 20px;    
+}
